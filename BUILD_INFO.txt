@@ -1,4 +1,4 @@
 Quotation Tool - lite release (generated, do not edit)
 Source: https://github.com/jonathandrennan/QuotationTool.git
-Commit: 4ecb0fc5bdb801ad479cd2a81144e479552f545d
-Built:  2026-11-26T12:46:46Z
+Commit: 96f36811df36f2d5f88605692fec546c0fea3d2c plus uncommitted changes (built from working tree)
+Built:  2026-12-03T15:19:07Z
